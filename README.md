@@ -139,7 +139,7 @@ Built by **Gaurav Bansal**, founder of [Slackroid](https://slackroid.com), Delhi
 
 [Portfolio](https://gauravbansal.slackroid.com/) · [GitHub](https://github.com/gaurav9968)
 
-Related projects: [NumStock](https://github.com/gaurav9968/numstock) · [SlackPass](https://github.com/gaurav9968/slackpass) · [Slackroid Marketplace](https://github.com/gaurav9968/slackroid-marketplace)
+Related projects: [Slackroid Tools](https://github.com/gaurav9968/slackroid-tools) · [NumStock](https://github.com/gaurav9968/numstock) · [SlackPass](https://github.com/gaurav9968/slackpass) · [Slackroid Marketplace](https://github.com/gaurav9968/slackroid-marketplace)
 
 ## License
 
